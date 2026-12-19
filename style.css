@@ -1,0 +1,56 @@
+body {
+  --paper: #101318;
+  --ink: #f9f9f7;
+  --muted: #b3bac3;
+  --line: #353b42;
+  --accent: #cbfa35;
+  --contrast: #0c1005;
+  --title: "Barlow Condensed", sans-serif;
+  --radius: 3px;
+  --pill: 3px;
+}
+.sportzone :is(h1, h2, h3, .logo) {
+  text-transform: uppercase;
+  letter-spacing: -0.012em;
+  font-weight: 700;
+}
+.sportzone .logo {
+  font-size: clamp(24px, 3vw, 39px);
+  font-style: italic;
+}
+.sportzone .logo svg {
+  fill: var(--accent);
+}
+.sportzone h1 {
+  font-size: clamp(58px, 6.2vw, 98px);
+  line-height: 0.95;
+  font-style: italic;
+}
+.sportzone .copy small {
+  color: var(--accent);
+}
+.sportzone .rail h2 {
+  border-color: var(--accent);
+}
+.sportzone .hero {
+  min-height: 540px;
+}
+.sportzone h3 {
+  font-size: clamp(23px, 2vw, 36px);
+  line-height: 1.02;
+}
+.sportzone .rail img {
+  transform: skew(-4deg);
+}
+.sportzone .primary {
+  text-transform: uppercase;
+  font-weight: 850;
+}
+@media (max-width: 640px) {
+  .sportzone .rail h3 {
+    font-size: 21px;
+  }
+  .sportzone .hero {
+    min-height: 430px;
+  }
+}
